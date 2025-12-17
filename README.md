@@ -23,7 +23,7 @@ La aplicación se abrirá en `http://localhost:5173`
 ## 📋 Funcionalidades
 
 ### 1. Creación de Pedidos (Vista Cliente)
-- Menú con 3 productos de ejemplo
+- Menú con productos de ejemplo
 - Selección de productos con ajuste de cantidad (+/-)
 - Botón para confirmar pedido
 - Al confirmar, se crea un pedido con estado inicial "Pendiente de pago"

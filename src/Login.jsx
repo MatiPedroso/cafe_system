@@ -69,12 +69,6 @@ function Login({ onLogin }) {
             Volver al Menú
           </button>
         </form>
-
-        <div className="login-info">
-          <p><strong>Datos de prueba:</strong></p>
-          <p>DNI: 12345678</p>
-          <p>Contraseña: mozo123</p>
-        </div>
       </div>
     </div>
   );
