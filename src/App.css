@@ -38,6 +38,7 @@ body::before {
   text-align: center;
   color: white;
   margin-bottom: 40px;
+  padding-top: 60px;
 }
 
 .app-header h1 {
@@ -51,6 +52,20 @@ body::before {
   opacity: 0.9;
 }
 
+@media (max-width: 768px) {
+  .app-header {
+    padding-top: 70px;
+  }
+  
+  .app-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .app-header p {
+    font-size: 1rem;
+  }
+}
+
 /* Navigation Corner Styles */
 .navigation-corner {
   position: fixed;
@@ -59,6 +74,13 @@ body::before {
   display: flex;
   gap: 10px;
   z-index: 1000;
+}
+
+@media (max-width: 768px) {
+  .navigation-corner {
+    top: 10px;
+    right: 10px;
+  }
 }
 
 .corner-btn {
@@ -72,6 +94,13 @@ body::before {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   text-transform: uppercase;
   letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  .corner-btn {
+    padding: 8px 15px;
+    font-size: 0.75rem;
+  }
 }
 
 .admin-btn {
